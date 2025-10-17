@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentación: Sistema de IA para Gestión Energética</title>
+    <style>
+        /* CSS para la Presentación */
+        :root {
+            --color-primary: #007bff; /* Azul vibrante */
+            --color-background: #ffffff; /* Fondo claro */
+            --color-text: #333333; /* Texto oscuro */
+            --color-section-bg: #f8f9fa; /* Fondo para secciones */
+            --color-success: #28a745; /* Verde para ventajas/pros */
+            --color-danger: #dc3545; /* Rojo para desventajas/contras */
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: var(--color-background);
+            color: var(--color-text);
+            margin: 0;
+            padding: 40px;
+            line-height: 1.8;
+            font-size: 1.2em; /* Mayor tamaño para presentación */
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: var(--color-primary);
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 3em;
+            border-bottom: 4px solid var(--color-primary);
+            padding-bottom: 15px;
+        }
+
+        h2 {
+            color: var(--color-primary);
+            font-size: 2em;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            color: var(--color-text);
+            font-size: 1.5em;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+
+        .section-card {
+            background-color: var(--color-section-bg);
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            padding: 10px 0;
+            margin-bottom: 10px;
+            border-bottom: 1px dashed #eee;
+            position: relative;
+            padding-left: 30px;
+        }
+
+        /* Estilos específicos para Pros/Contras/Ventajas/Desventajas (con iconos de texto) */
+        .pros-list li, .ventajas-list li {
+            color: var(--color-success);
+        }
+        .pros-list li::before, .ventajas-list li::before {
+            content: "✅";
+            position: absolute;
+            left: 0;
+        }
+
+        .contras-list li, .desventajas-list li, .obstaculos-list li {
+            color: var(--color-danger);
+        }
+        .contras-list li::before, .desventajas-list li::before, .obstaculos-list li::before {
+            content: "❌";
+            position: absolute;
+            left: 0;
+        }
+
+        .requisitos-list li {
+            color: var(--color-text);
+        }
+        .requisitos-list li::before {
+            content: "⚙️";
+            position: absolute;
+            left: 0;
+        }
+
+        .soluciones-list li {
+            color: var(--color-primary);
+        }
+        .soluciones-list li::before {
+            content: "💡";
+            position: absolute;
+            left: 0;
+        }
+        
+        .obstaculos-list h3 {
+             color: var(--color-danger);
+        }
+        
+        .flex-container {
+             display: flex; 
+             gap: 30px; 
+             flex-wrap: wrap; 
+        }
+
+        /* Responsive básico */
+        @media (max-width: 768px) {
+            body {
+                padding: 20px;
+                font-size: 1em;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Gestión Energética Inteligente y Local con IA</h1>
+    
+    <div class="section-card">
+        <h2>Requisitos para que el sistema funcione:</h2>
+        <ul class="requisitos-list">
+            <li>Recolección local de datos sobre patrones de uso y consumo energético del usuario.</li>
+            <li>Algoritmos de IA que analicen estos datos para identificar hábitos y predecir momentos de mayor demanda.</li>
+            <li>Control adaptativo que permita ajustar el rendimiento del dispositivo, ajustar o pausar o apagar procesos innecesarios y anticipar el uso para reducir el consumo energético.</li>
+            <li>Software que opera sin necesidad de conexión a la nube para preservar la privacidad y seguridad de los datos del usuario.</li>
+        </ul>
+    </div>
+    
+    <div class="section-card flex-container">
+        <div style="flex: 1; min-width: 300px;">
+            <h2>Pros:</h2>
+            <ul class="pros-list">
+                <li>Reducción significativa del consumo energético mediante una gestión personalizada y adaptativa.</li>
+                <li>Mayor privacidad y seguridad al no tener que enviar datos a la nube.</li>
+                <li>Mayor autonomía y respuesta rápida al funcionar localmente sin depender de internet.</li>
+                <li>Contribución al ahorro económico y eficiencia energética en hogares o instalaciones.</li>
+            </ul>
+        </div>
+        <div style="flex: 1; min-width: 300px;">
+            <h2>Contras:</h2>
+            <ul class="contras-list">
+                <li>Limitaciones en la capacidad de procesamiento y almacenamiento local en dispositivos pequeños o menos potentes.</li>
+                <li>Menor capacidad para colectivos o redes amplias, donde la IA en la nube puede aprender de múltiples usuarios y optimizar a nivel comunitario o industrial.</li>
+                <li>Dificultad en la actualización y mejora continua del modelo de IA local sin conexión remota.</li>
+                <li>Posibles costos iniciales en desarrollo en integración del sistema local.</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="section-card">
+        <h2>Obstáculos:</h2>
+        <ul class="obstaculos-list">
+            <li>Restricciones de hardware y recursos en dispositivos para ejecutar modelos de IA complejos.</li>
+            <li>Necesidad de algoritmos eficientes y ligeros que funcionan bien con poca potencia.</li>
+            <li>Mantenimiento y actualización de software sin conexión de red.</li>
+            <li>Complejidad en la personalización final del modelo a hábitos específicos.</li>
+        </ul>
+        
+        <h2 style="margin-top: 40px;">Posibles soluciones:</h2>
+        <ul class="soluciones-list">
+            <li>Uso de técnicas de **IA ligera** y modelos simplificados optimizados para **edge computing**.</li>
+            <li>Incorporación de sistemas de **actualización offline** o mediante conexión segura cuando sea necesario.</li>
+            <li>Desarrollo de modelos que aprendan progresivamente y se adapten con pocos datos, usando técnicas de **aprendizaje con refuerzo local**.</li>
+            <li>Integración con **hardware especializado** para procesamiento eficiente (como chips de IA embebidos).</li>
+            <li>Usar una IA de código abierto como **Llama** como base para facilitar el proceso de creación de la IA.</li>
+        </ul>
+    </div>
+    
+    <div class="section-card">
+        <h2>Opciones de Desarrollo de la IA</h2>
+        
+        <div style="margin-bottom: 40px;">
+            <h3>Usar Llama como base:</h3>
+            <div class="flex-container">
+                <div style="flex: 1; min-width: 280px;">
+                    <h3 style="color: var(--color-success);">Ventajas</h3>
+                    <ul class="ventajas-list">
+                        <li>Es un modelo ya entrenado y avanzado, reduce el tiempo y esfuerzo de desarrollo inicial.</li>
+                        <li>Ofrece flexibilidad y personalización para adaptar el modelo a necesidades específicas.</li>
+                        <li>Optimización para eficiencia y rendimiento en generación de texto y análisis de datos.</li>
+                        <li>Cuenta con una comunidad y ecosistema abierto que facilita soporte y mejoras continuas.</li>
+                        <li>Puede operar localmente, ayudando a mantener la privacidad.</li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 280px;">
+                    <h3 style="color: var(--color-danger);">Desventajas</h3>
+                    <ul class="desventajas-list">
+                        <li>Requiere recursos computacionales significativos para ajustar y optimizar.</li>
+                        <li>Depende del modelo base y posibles sesgos heredados de sus datos de entrenamiento.</li>
+                        <li>Restricciones de licenciamiento para uso comercial.</li>
+                        <li>Complejidad en la integración específica para gestión energética si no se adapta correctamente.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <h3>Crear la IA desde cero:</h3>
+            <div class="flex-container">
+                <div style="flex: 1; min-width: 280px;">
+                    <h3 style="color: var(--color-success);">Ventajas</h3>
+                    <ul class="ventajas-list">
+                        <li>Control total del diseño, datos, métodos y privacidad sin dependencia externa.</li>
+                        <li>Modelo completamente adaptado para las necesidades concretas del caso de uso.</li>
+                        <li>Sin limitaciones de licencia o dependencia de terceros.</li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 280px;">
+                    <h3 style="color: var(--color-danger);">Desventajas</h3>
+                    <ul class="desventajas-list">
+                        <li>Desarrollo costoso y largo, con necesidad de mucho conocimiento en IA y gestión energética.</li>
+                        <li>Costos altos para recolectar y limpiar datos específicos, entrenar y validar modelos.</li>
+                        <li>Requiere equipo de expertos multidisciplinarios para diseño, desarrollo y mantenimiento.</li>
+                        <li>Riesgo mayor de errores o bajo rendimiento sin experiencia adecuada.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+
+</div>
+
+</body>
+</html>
